@@ -1,0 +1,30 @@
+.cards {
+  display: flex;
+  gap: 12px;
+  margin: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid gainsboro;
+  border-radius: 12px;
+  padding: 16px;
+
+  .card-text {
+    display: flex;
+    flex-direction: column;
+  }
+
+  img {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .card-info {
+    display: flex;
+    gap: 10px;
+  }
+}
